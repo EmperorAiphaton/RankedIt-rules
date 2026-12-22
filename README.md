@@ -1,15 +1,8 @@
 # RankedIt Rules
 
-RankedIt Rules aggregates weighted, complete, strict rankings into one output
-ranking. Use it to compare aggregation methods on the same preferences, compute
-an aggregate ranking for an application, or experiment with custom scoring
-systems. These are the implementations used by
-[RankedIt.org](https://www.rankedit.org). The package contains no website
-frontend or datasets.
-
-Create a `RankingProfile`, then pass it to a static method on `RankAggregator`.
-Every aggregation method returns a list of candidate IDs from highest to lowest
-rank and leaves the input profile unchanged. No aggregator instance is needed.
+In this package, we provide a number of rank aggregation methods developed in the field of computational social choice. Each of our method aggregates a collection of weighted, complete, strict input rankings into a single output
+ranking. The implementation provided with this package is used by
+[RankedIt.org](https://www.rankedit.org), which makes the methods available online and provides several use cases. This package only contains the implementation of the rules and no details regarding the use cases, the used data, or frontend implementation. 
 
 ## Installation
 
